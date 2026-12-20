@@ -1,0 +1,14 @@
+VOICE-OVER EN – VIDEO_005
+Voices: LUMI = bright, cheerful, quick | BOBO = low, warm, a bit clumsy | NARRATOR = calm, friendly
+Pace: slow & clear for kids (~2 words/sec). Record one audio file per line.
+
+01_bobo_EN.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Lumi... there's a monster on the wall!
+02_lumi_EN.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: Don't worry, Bobo. Let me make a little light.
+03_lumi_EN.wav | 00:00:09,000 -> 00:00:14,000 | LUMI: Look: it's just the shadow of your teddy!
+04_bobo_EN.wav | 00:00:14,000 -> 00:00:19,000 | BOBO: Oh... that's just Hoppy!
+05_lumi_EN.wav | 00:00:19,000 -> 00:00:25,000 | LUMI: Shadows happen when something gets in the way of the light.
+06_lumi_EN.wav | 00:00:25,000 -> 00:00:31,000 | LUMI: And you can play with them! Look – a bird!
+07_bobo_EN.wav | 00:00:31,000 -> 00:00:36,000 | BOBO: And I'll make a bunny! Hop, hop, hop!
+08_bobo_EN.wav | 00:00:36,000 -> 00:00:42,000 | BOBO: The dark isn't so scary after all.
+09_lumi_EN.wav | 00:00:42,000 -> 00:00:46,000 | LUMI: Sleep tight, brave Bobo.
+10_lumi_EN.wav | 00:00:46,000 -> 00:00:49,000 | LUMI: What shadow animal can you make?

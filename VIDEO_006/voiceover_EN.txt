@@ -1,0 +1,14 @@
+VOICE-OVER EN – VIDEO_006
+Voices: LUMI = bright, cheerful, quick | BOBO = low, warm, a bit clumsy | NARRATOR = calm, friendly
+Pace: slow & clear for kids (~2 words/sec). Record one audio file per line.
+
+01_bobo_EN.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: A rainbow! I'm gonna run all the way to the end of it!
+02_lumi_EN.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: Bobo, wait! You can't actually touch the end of a rainbow.
+03_bobo_EN.wav | 00:00:09,000 -> 00:00:13,000 | BOBO: Phew... it keeps running away!
+04_lumi_EN.wav | 00:00:13,000 -> 00:00:19,000 | LUMI: That's because it's made of sunlight and raindrops.
+05_lumi_EN.wav | 00:00:19,000 -> 00:00:25,000 | LUMI: Each raindrop splits the light into all its colors.
+06_lumi_EN.wav | 00:00:25,000 -> 00:00:31,000 | LUMI: Red, orange, yellow, green, blue, indigo and violet!
+07_bobo_EN.wav | 00:00:31,000 -> 00:00:36,000 | BOBO: Can I make a rainbow too?
+08_lumi_EN.wav | 00:00:36,000 -> 00:00:42,000 | LUMI: Sure! Keep the sun behind you and spray a fine mist!
+09_bobo_EN.wav | 00:00:42,000 -> 00:00:46,000 | BOBO: Wow! My very own rainbow!
+10_lumi_EN.wav | 00:00:46,000 -> 00:00:49,000 | LUMI: What's your favorite color?

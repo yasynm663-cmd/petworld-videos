@@ -1,0 +1,14 @@
+VOICE-OVER DE – VIDEO_004
+Sprecher: LUMI = hell, fröhlich, schnell | BOBO = tief, warm, etwas tollpatschig | ERZÄHLER = ruhig, freundlich
+Tempo: langsam & deutlich für Kinder (ca. 2 Wörter/Sek.). Je Zeile eine eigene Audiodatei.
+
+01_bobo_DE.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Bsss... Bsss... Was summt denn da so?
+02_lumi_DE.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: Das ist Bella, die Biene! Komm, wir fragen sie.
+03_lumi_DE.wav | 00:00:09,000 -> 00:00:14,000 | LUMI: Bella hat ganz kleine Flügel. Die schlagen super schnell!
+04_lumi_DE.wav | 00:00:14,000 -> 00:00:19,000 | LUMI: Über zweihundert Mal in einer Sekunde! Das macht: Bsss!
+05_bobo_DE.wav | 00:00:19,000 -> 00:00:24,000 | BOBO: Ich probier's auch! Flatter, flatter...
+06_lumi_DE.wav | 00:00:24,000 -> 00:00:29,000 | LUMI: Hihi, deine Arme sind dafür zu groß, Bobo!
+07_lumi_DE.wav | 00:00:29,000 -> 00:00:35,000 | LUMI: Bella fliegt von Blume zu Blume und sammelt Nektar für Honig.
+08_bobo_DE.wav | 00:00:35,000 -> 00:00:40,000 | BOBO: Honig?! Danke, Bella, du bist die Beste!
+09_lumi_DE.wav | 00:00:40,000 -> 00:00:45,000 | LUMI: Bienen sind wichtig – also lass sie in Ruhe summen!
+10_bobo_DE.wav | 00:00:45,000 -> 00:00:48,000 | BOBO: Kannst du auch summen? Bsss!

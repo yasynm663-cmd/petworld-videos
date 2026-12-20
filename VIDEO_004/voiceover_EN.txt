@@ -1,0 +1,14 @@
+VOICE-OVER EN – VIDEO_004
+Voices: LUMI = bright, cheerful, quick | BOBO = low, warm, a bit clumsy | NARRATOR = calm, friendly
+Pace: slow & clear for kids (~2 words/sec). Record one audio file per line.
+
+01_bobo_EN.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Bzzz... bzzz... What's making that buzzing sound?
+02_lumi_EN.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: That's Bella the bee! Come on, let's ask her.
+03_lumi_EN.wav | 00:00:09,000 -> 00:00:14,000 | LUMI: Bella has teeny tiny wings. They flap super fast!
+04_lumi_EN.wav | 00:00:14,000 -> 00:00:19,000 | LUMI: More than two hundred times every second! That makes: bzzz!
+05_bobo_EN.wav | 00:00:19,000 -> 00:00:24,000 | BOBO: Let me try! Flap, flap, flap...
+06_lumi_EN.wav | 00:00:24,000 -> 00:00:29,000 | LUMI: Hehe, your arms are way too big for that, Bobo!
+07_lumi_EN.wav | 00:00:29,000 -> 00:00:35,000 | LUMI: Bella flies from flower to flower collecting nectar to make honey.
+08_bobo_EN.wav | 00:00:35,000 -> 00:00:40,000 | BOBO: Honey?! Thank you, Bella, you're the best!
+09_lumi_EN.wav | 00:00:40,000 -> 00:00:45,000 | LUMI: Bees are super important – so let them buzz in peace!
+10_bobo_EN.wav | 00:00:45,000 -> 00:00:48,000 | BOBO: Can you buzz too? Bzzz!

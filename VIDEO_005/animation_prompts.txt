@@ -1,0 +1,21 @@
+ANIMATION PROMPTS – VIDEO_005 (identical for DE + EN; lip-sync per language)
+
+SCENE 1 (4s, 00:00–00:04): Start from SCENE 1 image. Bobo pulls the blanket up to his nose, trembling slightly. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: BOBO.
+
+SCENE 2 (5s, 00:04–00:09): Start from SCENE 2 image. Lumi's tail glows brighter, warm light fills the room. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: LUMI.
+
+SCENE 3 (5s, 00:09–00:14): Start from SCENE 3 image. Camera pans from shadow to the bunny plush; shadow shrinks. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: LUMI.
+
+SCENE 4 (5s, 00:14–00:19): Start from SCENE 4 image. Bobo slowly lowers the blanket, smiles a little. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: BOBO.
+
+SCENE 5 (6s, 00:19–00:25): Start from SCENE 5 image. Light beam, bunny blocks it, shadow appears behind. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: LUMI.
+
+SCENE 6 (6s, 00:25–00:31): Start from SCENE 6 image. Bobo's paw shadow flaps like a bird across the wall. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: LUMI.
+
+SCENE 7 (5s, 00:31–00:36): Start from SCENE 7 image. Bunny shadow hops across the wall. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: BOBO.
+
+SCENE 8 (6s, 00:36–00:42): Start from SCENE 8 image. Bobo yawns, snuggles plush; lights dim softly. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: BOBO.
+
+SCENE 9 (4s, 00:42–00:46): Start from SCENE 9 image. Lumi settles on the nightstand, gentle glow pulse. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: LUMI.
+
+SCENE 10 (3s, 00:46–00:49): Start from SCENE 10 image. Logo fades in softly, both wave sleepily. Gentle camera movement, smooth 24fps, keep character design exactly consistent, speaking character: LUMI.

@@ -1,0 +1,26 @@
+PRODUCTION CHECKLIST – VIDEO_004
+Dauer/Duration: DE ~48s | EN ~48s (gleiche Szenen-Timings / same scene timings)
+
+[x] script_DE.txt / script_EN.txt – gleiche Story, natürliche Übersetzung
+[x] voiceover_DE.txt / voiceover_EN.txt – getrennte Sprachaufnahmen
+[x] subtitles_DE.srt / subtitles_EN.srt – synchron zu Szenen
+[x] image_prompts.txt / animation_prompts.txt – sprachneutral, ohne Text im Bild
+[x] youtube_metadata_DE.txt / youtube_metadata_EN.txt
+[ ] Bilder generieren (image_prompts.txt)
+[ ] Szenen animieren (animation_prompts.txt)
+[ ] Voice-over DE aufnehmen/generieren
+[ ] Voice-over EN aufnehmen/generieren
+[ ] Schnitt DE: Szenen + VO DE + Musik (leise, -20 dB unter Stimme)
+[ ] Schnitt EN: Szenen + VO EN + Musik
+[ ] Timing prüfen: ggf. Szenen um ±0,5s an Sprachlänge anpassen, dann SRT nachziehen
+[ ] Lip-Sync je Sprache prüfen
+[ ] Keine Sprachmischung in einem Video
+[ ] Export 1080x1920, MP4, H.264
+[ ] FREIGABE durch dich – erst dann hochladen (nicht automatisch veröffentlichen)
+
+QUALITY CHECK (erledigt):
+- Sprache: DE kindgerecht/natürlich, EN American English – OK
+- Inhalt: kindgerecht, keine Gewalt/Angst, positive Botschaft – OK
+- Konsistenz: gleiche Figuren, Szenen, Reihenfolge – OK
+- Timing: Untertitel max. ~2 Zeilen, Lesetempo kindgerecht – OK
+- Fakten geprüft (vereinfacht, aber korrekt) – OK

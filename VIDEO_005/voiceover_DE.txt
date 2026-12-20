@@ -1,0 +1,14 @@
+VOICE-OVER DE – VIDEO_005
+Sprecher: LUMI = hell, fröhlich, schnell | BOBO = tief, warm, etwas tollpatschig | ERZÄHLER = ruhig, freundlich
+Tempo: langsam & deutlich für Kinder (ca. 2 Wörter/Sek.). Je Zeile eine eigene Audiodatei.
+
+01_bobo_DE.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Lumi... da ist ein Monster an der Wand!
+02_lumi_DE.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: Keine Angst, Bobo. Ich mach mal ein bisschen Licht.
+03_lumi_DE.wav | 00:00:09,000 -> 00:00:14,000 | LUMI: Schau mal: Das ist nur der Schatten von deinem Kuscheltier!
+04_bobo_DE.wav | 00:00:14,000 -> 00:00:19,000 | BOBO: Oh... das ist ja nur Hoppel!
+05_lumi_DE.wav | 00:00:19,000 -> 00:00:25,000 | LUMI: Schatten entstehen, wenn etwas dem Licht im Weg steht.
+06_lumi_DE.wav | 00:00:25,000 -> 00:00:31,000 | LUMI: Und man kann damit spielen! Guck mal – ein Vogel!
+07_bobo_DE.wav | 00:00:31,000 -> 00:00:36,000 | BOBO: Und ich mache einen Hasen! Hoppel-hoppel!
+08_bobo_DE.wav | 00:00:36,000 -> 00:00:42,000 | BOBO: Das Dunkle ist gar nicht so gruselig.
+09_lumi_DE.wav | 00:00:42,000 -> 00:00:46,000 | LUMI: Schlaf gut, mutiger Bobo.
+10_lumi_DE.wav | 00:00:46,000 -> 00:00:49,000 | LUMI: Welche Schattenfigur kannst du?

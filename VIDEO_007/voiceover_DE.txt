@@ -1,0 +1,14 @@
+VOICE-OVER DE – VIDEO_007
+Sprecher: LUMI = hell, fröhlich, schnell | BOBO = tief, warm, etwas tollpatschig | ERZÄHLER = ruhig, freundlich
+Tempo: langsam & deutlich für Kinder (ca. 2 Wörter/Sek.). Je Zeile eine eigene Audiodatei.
+
+01_bobo_DE.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Zähneputzen? Och nööö, keine Lust!
+02_lumi_DE.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: Oh-oh! Ich sehe kleine Zuckermonster auf deinen Zähnen!
+03_bobo_DE.wav | 00:00:09,000 -> 00:00:13,000 | BOBO: Was? Die sollen da nicht wohnen!
+04_lumi_DE.wav | 00:00:13,000 -> 00:00:18,000 | LUMI: Dann los! Erbsengroß Zahnpasta drauf – und putzen!
+05_lumi_DE.wav | 00:00:18,000 -> 00:00:24,000 | LUMI: Oben kreisen, unten kreisen, rundherum – schrubb, schrubb!
+06_bobo_DE.wav | 00:00:24,000 -> 00:00:30,000 | BOBO: Und hinten auch! Tschüss, Zuckermonster!
+07_lumi_DE.wav | 00:00:30,000 -> 00:00:35,000 | LUMI: Zwei Minuten, morgens und abends – das ist der Trick!
+08_bobo_DE.wav | 00:00:35,000 -> 00:00:40,000 | BOBO: Ausspucken, und... blitzeblank!
+09_lumi_DE.wav | 00:00:40,000 -> 00:00:45,000 | LUMI: Super, Bobo! Jetzt sind deine Zähne stark und gesund.
+10_bobo_DE.wav | 00:00:45,000 -> 00:00:48,000 | BOBO: Putzt du heute mit uns?

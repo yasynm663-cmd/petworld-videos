@@ -1,0 +1,14 @@
+VOICE-OVER EN – VIDEO_007
+Voices: LUMI = bright, cheerful, quick | BOBO = low, warm, a bit clumsy | NARRATOR = calm, friendly
+Pace: slow & clear for kids (~2 words/sec). Record one audio file per line.
+
+01_bobo_EN.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Brush my teeth? Aww, nooo, I don't wanna!
+02_lumi_EN.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: Uh-oh! I see tiny sugar bugs on your teeth!
+03_bobo_EN.wav | 00:00:09,000 -> 00:00:13,000 | BOBO: What? They can't live in there!
+04_lumi_EN.wav | 00:00:13,000 -> 00:00:18,000 | LUMI: Let's go! A pea-sized bit of toothpaste – and brush!
+05_lumi_EN.wav | 00:00:18,000 -> 00:00:24,000 | LUMI: Little circles on top, little circles on the bottom – scrub, scrub!
+06_bobo_EN.wav | 00:00:24,000 -> 00:00:30,000 | BOBO: And in the back too! Bye-bye, sugar bugs!
+07_lumi_EN.wav | 00:00:30,000 -> 00:00:35,000 | LUMI: Two minutes, morning and night – that's the trick!
+08_bobo_EN.wav | 00:00:35,000 -> 00:00:40,000 | BOBO: Spit it out and... sparkly clean!
+09_lumi_EN.wav | 00:00:40,000 -> 00:00:45,000 | LUMI: Great job, Bobo! Now your teeth are strong and healthy.
+10_bobo_EN.wav | 00:00:45,000 -> 00:00:48,000 | BOBO: Will you brush with us tonight?
