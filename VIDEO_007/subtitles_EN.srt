@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:03,706
 Brush my teeth? Aww, nooo, I don't wanna!
 
 2
-00:00:04,000 --> 00:00:08,800
+00:00:04,006 --> 00:00:08,040
 Uh-oh! I see tiny sugar bugs on your teeth!
 
 3
-00:00:09,000 --> 00:00:12,800
+00:00:08,398 --> 00:00:10,376
 What? They can't live in there!
 
 4
-00:00:13,000 --> 00:00:17,800
+00:00:11,070 --> 00:00:15,501
 Let's go! A pea-sized bit of toothpaste – and brush!
 
 5
-00:00:18,000 --> 00:00:23,800
+00:00:16,662 --> 00:00:21,570
 Little circles on top, little circles on the bottom – scrub, scrub!
 
 6
-00:00:24,000 --> 00:00:29,800
+00:00:21,870 --> 00:00:25,239
 And in the back too! Bye-bye, sugar bugs!
 
 7
-00:00:30,000 --> 00:00:34,800
+00:00:25,539 --> 00:00:29,087
 Two minutes, morning and night – that's the trick!
 
 8
-00:00:35,000 --> 00:00:39,800
+00:00:30,402 --> 00:00:32,594
 Spit it out and... sparkly clean!
 
 9
-00:00:40,000 --> 00:00:44,800
+00:00:33,180 --> 00:00:37,905
 Great job, Bobo! Now your teeth are strong and healthy.
 
 10
-00:00:45,000 --> 00:00:47,800
+00:00:38,719 --> 00:00:40,959
 Will you brush with us tonight?

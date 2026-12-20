@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:03,796
 Wow! Ein ganzer Korb voller Blaubeeren – nur für mich!
 
 2
-00:00:04,000 --> 00:00:07,800
+00:00:04,096 --> 00:00:06,840
 Mmh, die sehen lecker aus, Bobo!
 
 3
-00:00:08,000 --> 00:00:11,800
+00:00:07,140 --> 00:00:09,009
 Die sind aber alle meins!
 
 4
-00:00:12,000 --> 00:00:17,800
+00:00:09,740 --> 00:00:12,771
 Bobo isst und isst... aber irgendwie ist es ganz still.
 
 5
-00:00:18,000 --> 00:00:22,800
+00:00:13,420 --> 00:00:16,007
 Hm. Alleine schmeckt es gar nicht so toll.
 
 6
-00:00:23,000 --> 00:00:27,800
+00:00:17,656 --> 00:00:20,103
 Lumi? Möchtest du ein paar Beeren?
 
 7
-00:00:28,000 --> 00:00:32,800
+00:00:20,403 --> 00:00:25,545
 Oh, wirklich? Danke, Bobo! Das ist so lieb!
 
 8
-00:00:33,000 --> 00:00:38,800
+00:00:25,845 --> 00:00:28,439
 Und plötzlich kommen alle Freunde dazu.
 
 9
-00:00:39,000 --> 00:00:43,800
+00:00:29,202 --> 00:00:31,695
 Zusammen schmeckt es tausendmal besser!
 
 10
-00:00:44,000 --> 00:00:47,800
+00:00:32,148 --> 00:00:34,682
 Mit wem teilst du heute etwas?

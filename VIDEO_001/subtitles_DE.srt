@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:03,787
 Lumi! Lumi! Jemand hat vom Mond abgebissen!
 
 2
-00:00:04,000 --> 00:00:07,800
+00:00:04,087 --> 00:00:08,774
 Hihi, keine Sorge, Bobo! Der Mond ist noch ganz.
 
 3
-00:00:08,000 --> 00:00:12,800
+00:00:09,074 --> 00:00:13,128
 Der Mond leuchtet nicht selbst. Die Sonne strahlt ihn an.
 
 4
-00:00:13,000 --> 00:00:17,800
+00:00:13,934 --> 00:00:16,234
 Wie eine Taschenlampe auf einem Ball?
 
 5
-00:00:18,000 --> 00:00:23,800
+00:00:16,534 --> 00:00:20,286
 Genau! Und der Mond wandert um die Erde herum.
 
 6
-00:00:24,000 --> 00:00:29,800
+00:00:21,026 --> 00:00:24,977
 Deshalb sehen wir mal viel und mal wenig vom hellen Teil.
 
 7
-00:00:30,000 --> 00:00:34,800
+00:00:26,933 --> 00:00:29,184
 Also hat niemand den Mond gegessen?
 
 8
-00:00:35,000 --> 00:00:39,800
+00:00:29,533 --> 00:00:33,746
 Nein! In ein paar Tagen ist er wieder kugelrund.
 
 9
-00:00:40,000 --> 00:00:44,800
+00:00:34,307 --> 00:00:36,721
 Juhu! Gute Nacht, lieber Mond!
 
 10
-00:00:45,000 --> 00:00:47,800
+00:00:37,717 --> 00:00:40,279
 Schau heute Abend mal nach oben!

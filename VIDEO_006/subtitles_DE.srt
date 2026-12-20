@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:03,348
 Ein Regenbogen! Ich renne bis zu seinem Ende!
 
 2
-00:00:04,000 --> 00:00:08,800
+00:00:04,152 --> 00:00:09,579
 Bobo, warte! Ein Regenbogen hat gar kein Ende zum Anfassen.
 
 3
-00:00:09,000 --> 00:00:12,800
+00:00:09,879 --> 00:00:11,591
 Puh... der läuft ja immer weg!
 
 4
-00:00:13,000 --> 00:00:18,800
+00:00:12,479 --> 00:00:15,978
 Weil er aus Sonnenlicht und Regentropfen gemacht ist.
 
 5
-00:00:19,000 --> 00:00:24,800
+00:00:16,278 --> 00:00:20,084
 Jeder Tropfen teilt das Licht in alle Farben auf.
 
 6
-00:00:25,000 --> 00:00:30,800
+00:00:20,384 --> 00:00:24,639
 Rot, Orange, Gelb, Grün, Blau, Indigo und Violett!
 
 7
-00:00:31,000 --> 00:00:35,800
+00:00:24,939 --> 00:00:27,239
 Kann ich auch einen Regenbogen machen?
 
 8
-00:00:36,000 --> 00:00:41,800
+00:00:27,539 --> 00:00:31,650
 Klar! Sonne im Rücken und ganz fein spritzen!
 
 9
-00:00:42,000 --> 00:00:45,800
+00:00:31,950 --> 00:00:34,446
 Wow! Mein eigener Regenbogen!
 
 10
-00:00:46,000 --> 00:00:48,800
+00:00:34,746 --> 00:00:37,339
 Welche Farbe magst du am liebsten?

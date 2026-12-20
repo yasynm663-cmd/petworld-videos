@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:03,796
 Wow! A whole basket of blueberries – all for me!
 
 2
-00:00:04,000 --> 00:00:07,800
+00:00:04,096 --> 00:00:06,840
 Mmm, those look yummy, Bobo!
 
 3
-00:00:08,000 --> 00:00:11,800
+00:00:07,140 --> 00:00:08,951
 But they're aaaall mine!
 
 4
-00:00:12,000 --> 00:00:17,800
+00:00:09,740 --> 00:00:13,120
 Bobo eats and eats... but somehow it's really quiet.
 
 5
-00:00:18,000 --> 00:00:22,800
+00:00:13,420 --> 00:00:17,356
 Hmm. It doesn't taste that great all by myself.
 
 6
-00:00:23,000 --> 00:00:27,800
+00:00:17,656 --> 00:00:20,103
 Lumi? Would you like some berries?
 
 7
-00:00:28,000 --> 00:00:32,800
+00:00:20,403 --> 00:00:24,365
 Oh, really? Thank you, Bobo! That's so sweet!
 
 8
-00:00:33,000 --> 00:00:38,800
+00:00:25,845 --> 00:00:28,902
 And suddenly, all their friends join in.
 
 9
-00:00:39,000 --> 00:00:43,800
+00:00:29,202 --> 00:00:31,848
 Together it tastes a thousand times better!
 
 10
-00:00:44,000 --> 00:00:47,800
+00:00:32,148 --> 00:00:34,375
 Who will you share with today?

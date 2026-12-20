@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:04,102
 Hey! Where's my puddle? It was right here yesterday!
 
 2
-00:00:04,000 --> 00:00:08,800
+00:00:04,402 --> 00:00:07,890
 The sun warmed the water up, nice and gently.
 
 3
-00:00:09,000 --> 00:00:13,800
+00:00:08,190 --> 00:00:12,245
 Then it floated up into the sky as invisible vapor.
 
 4
-00:00:14,000 --> 00:00:18,800
+00:00:12,545 --> 00:00:15,380
 The puddle flew away? Without wings?
 
 5
-00:00:19,000 --> 00:00:24,800
+00:00:15,680 --> 00:00:20,949
 Yep! Up high it's cool, and the droplets snuggle together into clouds.
 
 6
-00:00:25,000 --> 00:00:30,800
+00:00:21,249 --> 00:00:24,992
 When the cloud gets too heavy, it rains back down.
 
 7
-00:00:31,000 --> 00:00:36,800
+00:00:25,292 --> 00:00:27,592
 So my puddle is coming back!
 
 8
-00:00:37,000 --> 00:00:41,800
+00:00:27,892 --> 00:00:32,750
 Exactly! Round and round: up, cloud, rain, puddle!
 
 9
-00:00:42,000 --> 00:00:46,800
+00:00:33,255 --> 00:00:35,555
 Splash! Hi there, puddle!
 
 10
-00:00:47,000 --> 00:00:49,800
+00:00:35,855 --> 00:00:38,197
 Where will your water go today?

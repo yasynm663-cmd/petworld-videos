@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:03,787
 Lumi! Lumi! Somebody took a bite out of the moon!
 
 2
-00:00:04,000 --> 00:00:07,800
+00:00:04,087 --> 00:00:08,692
 Hehe, don't worry, Bobo! The moon is still all there.
 
 3
-00:00:08,000 --> 00:00:12,800
+00:00:09,074 --> 00:00:13,634
 The moon doesn't make its own light. The sun shines on it.
 
 4
-00:00:13,000 --> 00:00:17,800
+00:00:13,934 --> 00:00:16,065
 Like a flashlight on a ball?
 
 5
-00:00:18,000 --> 00:00:23,800
+00:00:16,534 --> 00:00:20,726
 Exactly! And the moon travels around the Earth.
 
 6
-00:00:24,000 --> 00:00:29,800
+00:00:21,026 --> 00:00:26,633
 That's why we sometimes see a lot of the bright side, and sometimes just a little.
 
 7
-00:00:30,000 --> 00:00:34,800
+00:00:26,933 --> 00:00:28,765
 So nobody ate the moon?
 
 8
-00:00:35,000 --> 00:00:39,800
+00:00:29,533 --> 00:00:34,007
 Nope! In a few days it'll be round and full again.
 
 9
-00:00:40,000 --> 00:00:44,800
+00:00:34,307 --> 00:00:37,417
 Yay! Good night, Mr. Moon!
 
 10
-00:00:45,000 --> 00:00:47,800
+00:00:37,717 --> 00:00:40,081
 Look up at the sky tonight!

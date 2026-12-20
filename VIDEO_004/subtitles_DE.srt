@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:02,940
 Bsss... Bsss... Was summt denn da so?
 
 2
-00:00:04,000 --> 00:00:08,800
+00:00:04,187 --> 00:00:08,460
 Das ist Bella, die Biene! Komm, wir fragen sie.
 
 3
-00:00:09,000 --> 00:00:13,800
+00:00:08,760 --> 00:00:12,787
 Bella hat ganz kleine Flügel. Die schlagen super schnell!
 
 4
-00:00:14,000 --> 00:00:18,800
+00:00:13,638 --> 00:00:18,667
 Über zweihundert Mal in einer Sekunde! Das macht: Bsss!
 
 5
-00:00:19,000 --> 00:00:23,800
+00:00:18,967 --> 00:00:21,904
 Ich probier's auch! Flatter, flatter...
 
 6
-00:00:24,000 --> 00:00:28,800
+00:00:22,730 --> 00:00:26,771
 Hihi, deine Arme sind dafür zu groß, Bobo!
 
 7
-00:00:29,000 --> 00:00:34,800
+00:00:27,071 --> 00:00:31,429
 Bella fliegt von Blume zu Blume und sammelt Nektar für Honig.
 
 8
-00:00:35,000 --> 00:00:39,800
+00:00:31,772 --> 00:00:35,065
 Honig?! Danke, Bella, du bist die Beste!
 
 9
-00:00:40,000 --> 00:00:44,800
+00:00:35,365 --> 00:00:39,077
 Bienen sind wichtig – also lass sie in Ruhe summen!
 
 10
-00:00:45,000 --> 00:00:47,800
+00:00:39,709 --> 00:00:41,999
 Kannst du auch summen? Bsss!

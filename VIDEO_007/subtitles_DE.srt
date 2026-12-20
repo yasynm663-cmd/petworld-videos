@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:03,388
 Zähneputzen? Och nööö, keine Lust!
 
 2
-00:00:04,000 --> 00:00:08,800
+00:00:04,006 --> 00:00:08,098
 Oh-oh! Ich sehe kleine Zuckermonster auf deinen Zähnen!
 
 3
-00:00:09,000 --> 00:00:12,800
+00:00:08,398 --> 00:00:10,770
 Was? Die sollen da nicht wohnen!
 
 4
-00:00:13,000 --> 00:00:17,800
+00:00:11,070 --> 00:00:16,362
 Dann los! Erbsengroß Zahnpasta drauf – und putzen!
 
 5
-00:00:18,000 --> 00:00:23,800
+00:00:16,662 --> 00:00:21,570
 Oben kreisen, unten kreisen, rundherum – schrubb, schrubb!
 
 6
-00:00:24,000 --> 00:00:29,800
+00:00:21,870 --> 00:00:24,864
 Und hinten auch! Tschüss, Zuckermonster!
 
 7
-00:00:30,000 --> 00:00:34,800
+00:00:25,539 --> 00:00:30,102
 Zwei Minuten, morgens und abends – das ist der Trick!
 
 8
-00:00:35,000 --> 00:00:39,800
+00:00:30,402 --> 00:00:32,880
 Ausspucken, und... blitzeblank!
 
 9
-00:00:40,000 --> 00:00:44,800
+00:00:33,180 --> 00:00:38,419
 Super, Bobo! Jetzt sind deine Zähne stark und gesund.
 
 10
-00:00:45,000 --> 00:00:47,800
+00:00:38,719 --> 00:00:40,448
 Putzt du heute mit uns?

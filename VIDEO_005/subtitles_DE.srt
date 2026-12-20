@@ -1,39 +1,39 @@
 1
-00:00:00,000 --> 00:00:03,800
+00:00:00,200 --> 00:00:02,500
 Lumi... da ist ein Monster an der Wand!
 
 2
-00:00:04,000 --> 00:00:08,800
+00:00:02,800 --> 00:00:07,608
 Keine Angst, Bobo. Ich mach mal ein bisschen Licht.
 
 3
-00:00:09,000 --> 00:00:13,800
+00:00:07,908 --> 00:00:11,995
 Schau mal: Das ist nur der Schatten von deinem Kuscheltier!
 
 4
-00:00:14,000 --> 00:00:18,800
+00:00:12,295 --> 00:00:13,991
 Oh... das ist ja nur Hoppel!
 
 5
-00:00:19,000 --> 00:00:24,800
+00:00:14,895 --> 00:00:18,458
 Schatten entstehen, wenn etwas dem Licht im Weg steht.
 
 6
-00:00:25,000 --> 00:00:30,800
+00:00:19,227 --> 00:00:22,512
 Und man kann damit spielen! Guck mal – ein Vogel!
 
 7
-00:00:31,000 --> 00:00:35,800
+00:00:22,812 --> 00:00:25,480
 Und ich mache einen Hasen! Hoppel-hoppel!
 
 8
-00:00:36,000 --> 00:00:41,800
+00:00:26,094 --> 00:00:28,527
 Das Dunkle ist gar nicht so gruselig.
 
 9
-00:00:42,000 --> 00:00:45,800
+00:00:29,026 --> 00:00:31,876
 Schlaf gut, mutiger Bobo.
 
 10
-00:00:46,000 --> 00:00:48,800
+00:00:32,176 --> 00:00:34,677
 Welche Schattenfigur kannst du?
