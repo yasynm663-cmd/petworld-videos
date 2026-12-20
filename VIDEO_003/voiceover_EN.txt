@@ -1,0 +1,14 @@
+VOICE-OVER EN – VIDEO_003
+Voices: LUMI = bright, cheerful, quick | BOBO = low, warm, a bit clumsy | NARRATOR = calm, friendly
+Pace: slow & clear for kids (~2 words/sec). Record one audio file per line.
+
+01_bobo_EN.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Wow! A whole basket of blueberries – all for me!
+02_lumi_EN.wav | 00:00:04,000 -> 00:00:08,000 | LUMI: Mmm, those look yummy, Bobo!
+03_bobo_EN.wav | 00:00:08,000 -> 00:00:12,000 | BOBO: But they're aaaall mine!
+04_narrator_EN.wav | 00:00:12,000 -> 00:00:18,000 | NARRATOR: Bobo eats and eats... but somehow it's really quiet.
+05_bobo_EN.wav | 00:00:18,000 -> 00:00:23,000 | BOBO: Hmm. It doesn't taste that great all by myself.
+06_bobo_EN.wav | 00:00:23,000 -> 00:00:28,000 | BOBO: Lumi? Would you like some berries?
+07_lumi_EN.wav | 00:00:28,000 -> 00:00:33,000 | LUMI: Oh, really? Thank you, Bobo! That's so sweet!
+08_narrator_EN.wav | 00:00:33,000 -> 00:00:39,000 | NARRATOR: And suddenly, all their friends join in.
+09_bobo_EN.wav | 00:00:39,000 -> 00:00:44,000 | BOBO: Together it tastes a thousand times better!
+10_lumi_EN.wav | 00:00:44,000 -> 00:00:48,000 | LUMI: Who will you share with today?

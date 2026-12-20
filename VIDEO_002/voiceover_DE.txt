@@ -1,0 +1,14 @@
+VOICE-OVER DE – VIDEO_002
+Sprecher: LUMI = hell, fröhlich, schnell | BOBO = tief, warm, etwas tollpatschig | ERZÄHLER = ruhig, freundlich
+Tempo: langsam & deutlich für Kinder (ca. 2 Wörter/Sek.). Je Zeile eine eigene Audiodatei.
+
+01_bobo_DE.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Hey! Wo ist meine Pfütze? Gestern war sie noch hier!
+02_lumi_DE.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: Die Sonne hat das Wasser ganz sanft gewärmt.
+03_lumi_DE.wav | 00:00:09,000 -> 00:00:14,000 | LUMI: Dann ist es als Dampf in den Himmel geschwebt.
+04_bobo_DE.wav | 00:00:14,000 -> 00:00:19,000 | BOBO: Die Pfütze ist geflogen? Ohne Flügel?
+05_lumi_DE.wav | 00:00:19,000 -> 00:00:25,000 | LUMI: Ja! Oben wird es kühl, und die Tröpfchen kuscheln sich zu Wolken.
+06_lumi_DE.wav | 00:00:25,000 -> 00:00:31,000 | LUMI: Wenn die Wolke zu schwer wird, regnet es wieder runter.
+07_bobo_DE.wav | 00:00:31,000 -> 00:00:37,000 | BOBO: Dann kommt meine Pfütze ja zurück!
+08_lumi_DE.wav | 00:00:37,000 -> 00:00:42,000 | LUMI: Genau! Immer im Kreis: hoch, Wolke, Regen, Pfütze!
+09_bobo_DE.wav | 00:00:42,000 -> 00:00:47,000 | BOBO: Platsch! Hallo, Pfütze!
+10_lumi_DE.wav | 00:00:47,000 -> 00:00:50,000 | LUMI: Und wohin geht dein Wasser heute?

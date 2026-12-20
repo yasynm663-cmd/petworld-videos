@@ -1,0 +1,14 @@
+VOICE-OVER DE – VIDEO_003
+Sprecher: LUMI = hell, fröhlich, schnell | BOBO = tief, warm, etwas tollpatschig | ERZÄHLER = ruhig, freundlich
+Tempo: langsam & deutlich für Kinder (ca. 2 Wörter/Sek.). Je Zeile eine eigene Audiodatei.
+
+01_bobo_DE.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Wow! Ein ganzer Korb voller Blaubeeren – nur für mich!
+02_lumi_DE.wav | 00:00:04,000 -> 00:00:08,000 | LUMI: Mmh, die sehen lecker aus, Bobo!
+03_bobo_DE.wav | 00:00:08,000 -> 00:00:12,000 | BOBO: Die sind aber alle meins!
+04_narrator_DE.wav | 00:00:12,000 -> 00:00:18,000 | ERZÄHLER: Bobo isst und isst... aber irgendwie ist es ganz still.
+05_bobo_DE.wav | 00:00:18,000 -> 00:00:23,000 | BOBO: Hm. Alleine schmeckt es gar nicht so toll.
+06_bobo_DE.wav | 00:00:23,000 -> 00:00:28,000 | BOBO: Lumi? Möchtest du ein paar Beeren?
+07_lumi_DE.wav | 00:00:28,000 -> 00:00:33,000 | LUMI: Oh, wirklich? Danke, Bobo! Das ist so lieb!
+08_narrator_DE.wav | 00:00:33,000 -> 00:00:39,000 | ERZÄHLER: Und plötzlich kommen alle Freunde dazu.
+09_bobo_DE.wav | 00:00:39,000 -> 00:00:44,000 | BOBO: Zusammen schmeckt es tausendmal besser!
+10_lumi_DE.wav | 00:00:44,000 -> 00:00:48,000 | LUMI: Mit wem teilst du heute etwas?

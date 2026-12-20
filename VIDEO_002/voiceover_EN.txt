@@ -1,0 +1,14 @@
+VOICE-OVER EN – VIDEO_002
+Voices: LUMI = bright, cheerful, quick | BOBO = low, warm, a bit clumsy | NARRATOR = calm, friendly
+Pace: slow & clear for kids (~2 words/sec). Record one audio file per line.
+
+01_bobo_EN.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Hey! Where's my puddle? It was right here yesterday!
+02_lumi_EN.wav | 00:00:04,000 -> 00:00:09,000 | LUMI: The sun warmed the water up, nice and gently.
+03_lumi_EN.wav | 00:00:09,000 -> 00:00:14,000 | LUMI: Then it floated up into the sky as invisible vapor.
+04_bobo_EN.wav | 00:00:14,000 -> 00:00:19,000 | BOBO: The puddle flew away? Without wings?
+05_lumi_EN.wav | 00:00:19,000 -> 00:00:25,000 | LUMI: Yep! Up high it's cool, and the droplets snuggle together into clouds.
+06_lumi_EN.wav | 00:00:25,000 -> 00:00:31,000 | LUMI: When the cloud gets too heavy, it rains back down.
+07_bobo_EN.wav | 00:00:31,000 -> 00:00:37,000 | BOBO: So my puddle is coming back!
+08_lumi_EN.wav | 00:00:37,000 -> 00:00:42,000 | LUMI: Exactly! Round and round: up, cloud, rain, puddle!
+09_bobo_EN.wav | 00:00:42,000 -> 00:00:47,000 | BOBO: Splash! Hi there, puddle!
+10_lumi_EN.wav | 00:00:47,000 -> 00:00:50,000 | LUMI: Where will your water go today?

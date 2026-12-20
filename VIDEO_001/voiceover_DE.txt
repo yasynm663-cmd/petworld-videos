@@ -1,0 +1,14 @@
+VOICE-OVER DE – VIDEO_001
+Sprecher: LUMI = hell, fröhlich, schnell | BOBO = tief, warm, etwas tollpatschig | ERZÄHLER = ruhig, freundlich
+Tempo: langsam & deutlich für Kinder (ca. 2 Wörter/Sek.). Je Zeile eine eigene Audiodatei.
+
+01_bobo_DE.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Lumi! Lumi! Jemand hat vom Mond abgebissen!
+02_lumi_DE.wav | 00:00:04,000 -> 00:00:08,000 | LUMI: Hihi, keine Sorge, Bobo! Der Mond ist noch ganz.
+03_lumi_DE.wav | 00:00:08,000 -> 00:00:13,000 | LUMI: Der Mond leuchtet nicht selbst. Die Sonne strahlt ihn an.
+04_bobo_DE.wav | 00:00:13,000 -> 00:00:18,000 | BOBO: Wie eine Taschenlampe auf einem Ball?
+05_lumi_DE.wav | 00:00:18,000 -> 00:00:24,000 | LUMI: Genau! Und der Mond wandert um die Erde herum.
+06_lumi_DE.wav | 00:00:24,000 -> 00:00:30,000 | LUMI: Deshalb sehen wir mal viel und mal wenig vom hellen Teil.
+07_bobo_DE.wav | 00:00:30,000 -> 00:00:35,000 | BOBO: Also hat niemand den Mond gegessen?
+08_lumi_DE.wav | 00:00:35,000 -> 00:00:40,000 | LUMI: Nein! In ein paar Tagen ist er wieder kugelrund.
+09_bobo_DE.wav | 00:00:40,000 -> 00:00:45,000 | BOBO: Juhu! Gute Nacht, lieber Mond!
+10_lumi_DE.wav | 00:00:45,000 -> 00:00:48,000 | LUMI: Schau heute Abend mal nach oben!

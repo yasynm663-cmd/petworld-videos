@@ -1,0 +1,14 @@
+VOICE-OVER EN – VIDEO_001
+Voices: LUMI = bright, cheerful, quick | BOBO = low, warm, a bit clumsy | NARRATOR = calm, friendly
+Pace: slow & clear for kids (~2 words/sec). Record one audio file per line.
+
+01_bobo_EN.wav | 00:00:00,000 -> 00:00:04,000 | BOBO: Lumi! Lumi! Somebody took a bite out of the moon!
+02_lumi_EN.wav | 00:00:04,000 -> 00:00:08,000 | LUMI: Hehe, don't worry, Bobo! The moon is still all there.
+03_lumi_EN.wav | 00:00:08,000 -> 00:00:13,000 | LUMI: The moon doesn't make its own light. The sun shines on it.
+04_bobo_EN.wav | 00:00:13,000 -> 00:00:18,000 | BOBO: Like a flashlight on a ball?
+05_lumi_EN.wav | 00:00:18,000 -> 00:00:24,000 | LUMI: Exactly! And the moon travels around the Earth.
+06_lumi_EN.wav | 00:00:24,000 -> 00:00:30,000 | LUMI: That's why we sometimes see a lot of the bright side, and sometimes just a little.
+07_bobo_EN.wav | 00:00:30,000 -> 00:00:35,000 | BOBO: So nobody ate the moon?
+08_lumi_EN.wav | 00:00:35,000 -> 00:00:40,000 | LUMI: Nope! In a few days it'll be round and full again.
+09_bobo_EN.wav | 00:00:40,000 -> 00:00:45,000 | BOBO: Yay! Good night, Mr. Moon!
+10_lumi_EN.wav | 00:00:45,000 -> 00:00:48,000 | LUMI: Look up at the sky tonight!

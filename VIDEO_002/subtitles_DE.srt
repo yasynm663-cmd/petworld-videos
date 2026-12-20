@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,800
+Hey! Wo ist meine Pfütze? Gestern war sie noch hier!
+
+2
+00:00:04,000 --> 00:00:08,800
+Die Sonne hat das Wasser ganz sanft gewärmt.
+
+3
+00:00:09,000 --> 00:00:13,800
+Dann ist es als Dampf in den Himmel geschwebt.
+
+4
+00:00:14,000 --> 00:00:18,800
+Die Pfütze ist geflogen? Ohne Flügel?
+
+5
+00:00:19,000 --> 00:00:24,800
+Ja! Oben wird es kühl, und die Tröpfchen kuscheln sich zu Wolken.
+
+6
+00:00:25,000 --> 00:00:30,800
+Wenn die Wolke zu schwer wird, regnet es wieder runter.
+
+7
+00:00:31,000 --> 00:00:36,800
+Dann kommt meine Pfütze ja zurück!
+
+8
+00:00:37,000 --> 00:00:41,800
+Genau! Immer im Kreis: hoch, Wolke, Regen, Pfütze!
+
+9
+00:00:42,000 --> 00:00:46,800
+Platsch! Hallo, Pfütze!
+
+10
+00:00:47,000 --> 00:00:49,800
+Und wohin geht dein Wasser heute?
